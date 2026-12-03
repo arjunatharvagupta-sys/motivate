@@ -45,7 +45,7 @@ The entire site is one file — `index.html`, about 20 KB — with its CSS inlin
 |---|---|
 | Copy (all of it) | `<section>` blocks in `index.html` |
 | Visual system | `:root` custom properties at the top of the `<style>` block — `--ink`, `--paper`, and the `--paper-dim` … `--paper-faintest` scale |
-| Scroll reveal | `.reveal` classes with staggered `--d1` / `--d2` delays |
+| Scroll reveal | `.reveal` plus `.reveal-d1` / `.reveal-d2` classes, for a staggered fade-in |
 | Type | Fraunces (display, variable) and JetBrains Mono (labels), loaded from Google Fonts |
 | Favicon | An inline SVG data URI — no image files |
 
